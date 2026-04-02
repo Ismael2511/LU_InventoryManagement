@@ -15,16 +15,16 @@ npm run dev
 ## Project Architecture
 ```
 src/
-    main.js                    # App entry point, creates Vue app + Pinia
-    App.vue                    # Root component, layout + lifecycle
+    main.js                    
+    App.vue                    
     assets/
-        main.css               # Global styles + CSS variables
+        main.css               
     components/
-        Filters.vue            # Search, category dropdown, stock toggle, sort
-        ProductForm.vue        # Add-product form with validation
-        ProductTable.vue       # Product table with inline stock editing
+        Filters.vue            
+        ProductForm.vue        
+        ProductTable.vue       
     stores/
-        productStore.js        # Pinia store (state, getters, actions)
+        productStore.js        
 ```
 ## Design Decisions
 
